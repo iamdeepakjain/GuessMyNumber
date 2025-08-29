@@ -20,7 +20,3 @@ It helps beginners understand "loops, conditionals, user input, and random numbe
 - Language: Java  
 - IDE:IntelliJ
 - Core Concepts:Loops, Conditionals, Scanner Class, Random Numbers  
-
----
-
- 📂 Project Structure  
